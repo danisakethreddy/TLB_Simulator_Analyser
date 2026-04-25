@@ -1,0 +1,6 @@
+# External dependencies for graph generation
+matplotlib>=3.5.0
+
+# Note: This project heavily utilizes Python's Standard Library (tkinter, threading, etc.)
+# Tkinter is bundled with Python on Windows/macOS. 
+# On Linux, you might need to install it via your system package manager (e.g., `sudo apt install python3-tk`).
